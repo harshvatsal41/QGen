@@ -64,9 +64,10 @@ const organizationLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${BASE}/#organization`,
-  name: "Luminara Software Solutions",
-  url: "https://luminaraconsulting.co",
-  logo: `${BASE}/icon.svg`,
+  name: "Luminara",
+  legalName: "Luminara Software Solutions",
+  url: "https://www.luminaraconsulting.co",
+  logo: "https://www.luminaraconsulting.co/icon.svg",
   sameAs: ["https://lumihop.luminaraconsulting.co"],
 };
 

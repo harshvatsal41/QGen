@@ -47,6 +47,7 @@ export default function SiteFooter() {
               <li><Link href="/privacy" className="text-sm text-white/70 hover:text-white">Privacy policy</Link></li>
               <li><Link href="/terms" className="text-sm text-white/70 hover:text-white">Terms of service</Link></li>
               <li><Link href="/refund" className="text-sm text-white/70 hover:text-white">Refund policy</Link></li>
+              <li><a href="https://www.luminaraconsulting.co/products/lumiqgen" className="text-sm text-white/70 hover:text-white">A Luminara product</a></li>
             </ul>
           </div>
         </div>
